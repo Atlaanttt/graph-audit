@@ -1,41 +1,58 @@
 # Graph-Based Analysis of Document Access Under Dynamic Organizational Relationships
 
-An employee loses a temporary grant to a document. Can the auditor confirm that read access ended? This repository contains the algorithms, synthetic fixtures, recorded decisions and results used to study that question. No production systems or employee records are required. The experiments use a fixed allow-only policy and a known set of potential relationships.
+A temporary grant has been removed. The audit reports whether an employee can still read a document, whether all routes are blocked or whether evidence is missing. This repository contains the simulation code, synthetic test inputs, recorded authorization decisions and reproducible tables.
 
-## Reproduce the results
+## Start with the paper
 
-Run from the repository root with Python 3.13.15 on Windows, the environment used for the recorded runs. Use a clean virtual environment. The full replay starts four workers. Keep Python assertions enabled. Git preserves file bytes because recorded hashes and line endings matter.
+[All six tables as data](tables.json) В· [Per-graph counts](validation/by_graph.csv) В· [Mask definitions](enumeration/nested/design.json) В· [One decision per row](results/pairs.csv)
+
+Run these commands from the repository root. The first command needs only the Python standard library. For the full replay, use a clean environment with Python 3.13.15 on Windows, NumPy 2.5.3 and NetworkX 3.7. Keep assertions enabled. The simulation starts four workers.
 
 ~~~sh
+python -B paper_tables.py
 python -m pip install -r requirements.txt
 python -B verify.py --all
 ~~~
 
-The shorter command `python -B verify.py` checks file hashes and replays the two comparison samples. The full command also rebuilds the small-graph results from recorded local engine decisions and reruns the larger simulations. Neither command starts a server. Use `python -B enumeration/verify.py` for the small graphs alone.
+The full replay rebuilds results from archived engine decisions and reruns the larger simulations. No service or cloud account is required. A shorter run with `python -B verify.py` checks the manifest, runs both five-level samples, rebuilds the demo, repeats the secondary analysis and compares all table cells. Use `python -B enumeration/verify.py` for the enumeration alone. The original inputs retain their exact bytes. Hashes check file integrity.
 
-## Where each result comes from
-
-| Paper | Inputs and method | Output |
+| Result | Method and inputs | Records to inspect |
 | --- | --- | --- |
-| Table I and Fig. 1 | [Graph generator](simulate.py), [SQLite and path comparison](compare.py), [reference pairs](reference.csv) | [Counts](results/totals.json), [pair decisions](results/pairs.csv), [disclosure trials](results/lookups.csv) |
-| Tables II and III | [Masks](enumeration/patterns/check.py), [weights](enumeration/experiments/weights.py) | [Denials](enumeration/experiments/results/denied.csv), [weighted results](enumeration/experiments/results/weights.csv) |
-| Tables IV and V and Fig. 2 | [OpenFGA decisions](enumeration/original/results/full_states.json), [two-engine records](enumeration/experiments/recordings), [enumeration](enumeration/original/experiment.py) | [Small graphs](enumeration/experiments/results/small.csv), [rule outcomes](enumeration/original/results/summary.json) |
-| Table VI and Fig. 3 | [Edge order](enumeration/nested/design.json), [reachability and certificates](enumeration/nested/analyze.py), [independent check](enumeration/nested/independent.py) | [Per graph](enumeration/nested/results/summary.csv), [gap placements](enumeration/nested/results/two_gaps.csv) |
-| Candidate inventory | [Simulation plan](simulation/PLAN.md), [sensitivity test](simulation/inventory.py) | [Inventory results](simulation/results/inventory.csv), [all events](simulation/results/events.csv) |
+| Fig. 1 and complete access | [Generator](simulate.py), [SQLite and path queries](compare.py) | [Pairs](results/pairs.csv), series A, seed 0, index 548. The path ends in a folder grant. Folder inheritance is implicit. |
+| Table I | [Independent traversal and resampling](audit_tables.py) | [Totals](validation/summary.csv), [resampling](validation/graph_bootstrap.csv), [disclosures](results/lookups.csv) |
+| Tables II and III | [Masks](enumeration/patterns/check.py), [weights](enumeration/experiments/weights.py) | [Per-mask results](enumeration/patterns/results/masks.csv), [denials](enumeration/experiments/results/denied.csv), [weighted results](enumeration/experiments/results/weights.csv) |
+| Tables IV and V, Fig. 2 | [OpenFGA decisions](enumeration/original/results/full_states.json), [engine logs](enumeration/experiments/recordings), [enumeration](enumeration/original/experiment.py) | [Small graphs](enumeration/experiments/results/small.csv), [two-group views](enumeration/original/results/views_2.csv), [rule outcomes](enumeration/original/results/summary.json) |
+| Table VI and Fig. 3 | [Templates](enumeration/nested/design.json), [reachability](enumeration/nested/analyze.py), [independent test](enumeration/nested/independent.py) | [Per graph](enumeration/nested/results/summary.csv), [gap pairs](enumeration/nested/results/two_gaps.csv) |
+| Inventory checks | [Candidate sensitivity](simulation/inventory.py), [fixed losses](simulation/fixed.py) | [Expanded inventory](simulation/results/inventory.csv), [fixed losses](simulation/results/fixed.csv), [omitted group](enumeration/patterns/results/omitted_team.csv) |
 
-The local engine recordings use OpenFGA 1.23.1 and Casbin for Python 1.43.0. Capture scripts are included to document how the synthetic decisions were obtained. See the [nested study instructions](enumeration/nested/README.md) for the optional live rerun. No binaries or external field data are distributed. The Amazon feasibility check was excluded from the accuracy analysis.
+The offline replay reads local records from OpenFGA 1.23.1 and Casbin for Python 1.43.0. [Optional capture instructions](enumeration/nested/README.md) explain how those decisions were obtained. No executables, production credentials or employee records are distributed. The [interactive example in Russian](Graph_Audit_Demo_RU.html) runs locally after download.
 
-Download [the Russian interactive demo](Graph_Audit_Demo_RU.html) and open it locally. Its example is seed 0, index 548 in sample A. The [comparison plan](PLAN.md) describes the follow-up study.
+## Interpretation
 
-## Scope
+The four SQLite variants change which links the query can use. The recursive query with folder inheritance and the graph traversal agree with complete evidence. The two extreme graphs also recover the exact decision with partial evidence. Timing, staffing, incident rates and comparisons with commercial products are outside the experiment.
 
-No Microsoft product was installed or benchmarked. A directory, an operating system access check and an auditor reconstructing a historical decision are different components. An audit layer can consume authorized snapshots from existing systems. The four SQLite queries deliberately vary the information used. Neither an incomplete query nor zero filling stands for Active Directory. Other implementations can also return proofs. No speed, cost, error prevalence, optimality or vendor claim follows.
+### Sampling
 
-## Sampling
+Each generated graph has 10,000 employees, 500 groups in five layers, 5,000 folders and 50,000 documents in the main comparison. The primary sample contains 500 distinct employee and document pairs with a candidate route per graph. The separate uniform sample is drawn first. Seeds 0 through 19 form A and 20 through 39 form B. Both use the same generator. Each candidate relation is binary. The auditor can see the candidate inventory but cannot infer missing bits from generator slot order or activation probabilities.
 
-The full states are fixed synthetic assignments. Only a single document read operation after confirmed deletion is modeled. There is no actual unauthorized access, actual employee or domain data. The results apply to five levels and the 500 potential-route pairs on each graph, not random users or all enterprise data. Each level has 100 groups, and folder membership of a document is known. Assignment rates, closed inventories and monotone grants are strong assumptions. There are no deny rules, cross-domain effects, time mismatches or unlisted routes.
+[The comparison plan](PLAN.md) describes the earlier analysis. [The simulation plan](simulation/PLAN.md) covers the full size and depth grid for A. The membership outage comparison, independent set-based traversal and graph bootstrap are secondary analyses. Series A was inspected before these checks were extended to B. Neither series represents field data.
 
-Series A uses the primary corporate sample. reference.csv is the projection of the prior results/events.csv at size 2, levels 5 and index at least 500. The column doc is renamed document. Series B uses the same generator with seeds 20 through 39. Each series includes 20 graphs with 10,000 employees, 500 groups, 5,000 folders and 50,000 documents per graph. The new seeds test replication within the generator, not external validity.
+### Table I and robustness checks
+
+The main sample is labelled `route`. The order of missing facts is random for `scattered` and grouped by a shared random ordering of group identifiers for `cluster`. Each mask removes the stated fraction of candidate bits separately in each of the four sources, including zeroes. An outage removes every fact in the indicated source only. M represents employee memberships, H group nesting, F folder grants and D direct group grants on files. FD removes both grant sources. Outages have a different budget from percentage masks.
+
+In each five-level graph, a 20% mask hides 4,000 memberships, 160 nesting records, 2,000 folder grants and 20,000 document grants. This totals 26,160 hidden facts per graph. Losing the entire membership source hides 20,000 facts. The script checks these counts on every graph. For a matched test of placement, use Tables II and III. Each two-gap mask in those tables hides one membership and one grant.
+
+* Coverage equals (confirmed retentions + confirmed denials) / all cases.
+* Retention confirmation equals confirmed retentions / all full-state allowances.
+* Denial confirmation equals confirmed denials / all full-state denials.
+* The gap is denial confirmation minus retention confirmation in percentage points. The counts in Table I use the full-state denominators. An unresolved case is a deferral.
+
+For a separate replay, run `python -B audit_tables.py new_checks` with a new directory name. The script shares the generator and masks with the main study, uses explicit set traversal, checks every primary decision against the recorded pairs and checks all A cell counts against the simulation archive. It evaluates eight settings on the same pairs within each series. It draws 10,000 samples of 20 whole graphs with replacement per series using NumPy seed 20261217. Each sample pools the counts before computing rates. Matched contrasts reuse the same graph indices. The 2.5th and 97.5th percentiles describe sensitivity to the graph sample under the generator. They are not bounds on performance in an organization.
+
+### Original comparison files
+
+The first 10,000 rows in [pairs.csv](results/pairs.csv) use the same cases as [reference.csv](reference.csv), a projection of [events.csv](simulation/results/events.csv) with size 2, five levels and indices 500 through 999. The column doc is renamed document. [Totals](results/totals.json) and [per-graph records](results/graph_results.csv) preserve the original complete-query and adaptive comparisons.
 
 ## Data dictionary and calculations
 

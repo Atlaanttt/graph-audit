@@ -1,0 +1,2179 @@
+{
+  "1": {
+    "all": {
+      "views": 9,
+      "pairs": 16,
+      "counts": {
+        "visible": {
+          "retained": 1,
+          "revoked": 8,
+          "unknown": 0,
+          "justified": 6,
+          "unsupported_revocation": 3,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 1,
+          "revoked": 3,
+          "unknown": 5,
+          "justified": 4,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "visible_or_wait": {
+          "retained": 1,
+          "revoked": 3,
+          "unknown": 5,
+          "justified": 4,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "path_audit": {
+          "retained": 1,
+          "revoked": 5,
+          "unknown": 3,
+          "justified": 6,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 1,
+          "revoked": 5,
+          "unknown": 3,
+          "justified": 6,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 1,
+          "revoked": 5,
+          "unknown": 3,
+          "justified": 6,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "incomplete": {
+      "views": 5,
+      "pairs": 12,
+      "counts": {
+        "visible": {
+          "retained": 0,
+          "revoked": 5,
+          "unknown": 0,
+          "justified": 2,
+          "unsupported_revocation": 3,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 0,
+          "revoked": 0,
+          "unknown": 5,
+          "justified": 0,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "visible_or_wait": {
+          "retained": 0,
+          "revoked": 0,
+          "unknown": 5,
+          "justified": 0,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "path_audit": {
+          "retained": 0,
+          "revoked": 2,
+          "unknown": 3,
+          "justified": 2,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 0,
+          "revoked": 2,
+          "unknown": 3,
+          "justified": 2,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 0,
+          "revoked": 2,
+          "unknown": 3,
+          "justified": 2,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_source": {
+      "views": 9,
+      "pairs": 16,
+      "counts": {
+        "visible": {
+          "retained": 1,
+          "revoked": 8,
+          "unknown": 0,
+          "justified": 6,
+          "unsupported_revocation": 3,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 1,
+          "revoked": 3,
+          "unknown": 5,
+          "justified": 4,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "visible_or_wait": {
+          "retained": 1,
+          "revoked": 3,
+          "unknown": 5,
+          "justified": 4,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "path_audit": {
+          "retained": 1,
+          "revoked": 5,
+          "unknown": 3,
+          "justified": 6,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 1,
+          "revoked": 5,
+          "unknown": 3,
+          "justified": 6,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 1,
+          "revoked": 5,
+          "unknown": 3,
+          "justified": 6,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_unknown_count": {
+      "0": {
+        "views": 4,
+        "pairs": 4,
+        "counts": {
+          "visible": {
+            "retained": 1,
+            "revoked": 3,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 1,
+            "revoked": 3,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 1,
+            "revoked": 3,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 1,
+            "revoked": 3,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 1,
+            "revoked": 3,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 1,
+            "revoked": 3,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "1": {
+        "views": 4,
+        "pairs": 8,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 4,
+            "unknown": 0,
+            "justified": 2,
+            "unsupported_revocation": 2,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 4,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 2
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 4,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 2
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 2,
+            "unknown": 2,
+            "justified": 2,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 2,
+            "unknown": 2,
+            "justified": 2,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 2,
+            "unknown": 2,
+            "justified": 2,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "2": {
+        "views": 1,
+        "pairs": 4,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 1,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 1,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      }
+    }
+  },
+  "2": {
+    "all": {
+      "views": 81,
+      "pairs": 256,
+      "counts": {
+        "visible": {
+          "retained": 17,
+          "revoked": 64,
+          "unknown": 0,
+          "justified": 42,
+          "unsupported_revocation": 39,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 7,
+          "revoked": 9,
+          "unknown": 65,
+          "justified": 16,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 26
+        },
+        "visible_or_wait": {
+          "retained": 17,
+          "revoked": 9,
+          "unknown": 55,
+          "justified": 26,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 16
+        },
+        "path_audit": {
+          "retained": 17,
+          "revoked": 25,
+          "unknown": 39,
+          "justified": 42,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 17,
+          "revoked": 25,
+          "unknown": 39,
+          "justified": 42,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 17,
+          "revoked": 25,
+          "unknown": 39,
+          "justified": 42,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "incomplete": {
+      "views": 65,
+      "pairs": 240,
+      "counts": {
+        "visible": {
+          "retained": 10,
+          "revoked": 55,
+          "unknown": 0,
+          "justified": 26,
+          "unsupported_revocation": 39,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 0,
+          "revoked": 0,
+          "unknown": 65,
+          "justified": 0,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 26
+        },
+        "visible_or_wait": {
+          "retained": 10,
+          "revoked": 0,
+          "unknown": 55,
+          "justified": 10,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 16
+        },
+        "path_audit": {
+          "retained": 10,
+          "revoked": 16,
+          "unknown": 39,
+          "justified": 26,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 10,
+          "revoked": 16,
+          "unknown": 39,
+          "justified": 26,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 10,
+          "revoked": 16,
+          "unknown": 39,
+          "justified": 26,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_source": {
+      "views": 25,
+      "pairs": 64,
+      "counts": {
+        "visible": {
+          "retained": 7,
+          "revoked": 18,
+          "unknown": 0,
+          "justified": 18,
+          "unsupported_revocation": 7,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 7,
+          "revoked": 9,
+          "unknown": 9,
+          "justified": 16,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "visible_or_wait": {
+          "retained": 7,
+          "revoked": 9,
+          "unknown": 9,
+          "justified": 16,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "path_audit": {
+          "retained": 7,
+          "revoked": 11,
+          "unknown": 7,
+          "justified": 18,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 7,
+          "revoked": 11,
+          "unknown": 7,
+          "justified": 18,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 7,
+          "revoked": 11,
+          "unknown": 7,
+          "justified": 18,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_unknown_count": {
+      "0": {
+        "views": 16,
+        "pairs": 16,
+        "counts": {
+          "visible": {
+            "retained": 7,
+            "revoked": 9,
+            "unknown": 0,
+            "justified": 16,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 7,
+            "revoked": 9,
+            "unknown": 0,
+            "justified": 16,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 7,
+            "revoked": 9,
+            "unknown": 0,
+            "justified": 16,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 7,
+            "revoked": 9,
+            "unknown": 0,
+            "justified": 16,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 7,
+            "revoked": 9,
+            "unknown": 0,
+            "justified": 16,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 7,
+            "revoked": 9,
+            "unknown": 0,
+            "justified": 16,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "1": {
+        "views": 32,
+        "pairs": 64,
+        "counts": {
+          "visible": {
+            "retained": 8,
+            "revoked": 24,
+            "unknown": 0,
+            "justified": 20,
+            "unsupported_revocation": 12,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 32,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 20
+          },
+          "visible_or_wait": {
+            "retained": 8,
+            "revoked": 0,
+            "unknown": 24,
+            "justified": 8,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 12
+          },
+          "path_audit": {
+            "retained": 8,
+            "revoked": 12,
+            "unknown": 12,
+            "justified": 20,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 8,
+            "revoked": 12,
+            "unknown": 12,
+            "justified": 20,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 8,
+            "revoked": 12,
+            "unknown": 12,
+            "justified": 20,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "2": {
+        "views": 24,
+        "pairs": 96,
+        "counts": {
+          "visible": {
+            "retained": 2,
+            "revoked": 22,
+            "unknown": 0,
+            "justified": 6,
+            "unsupported_revocation": 18,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 24,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 6
+          },
+          "visible_or_wait": {
+            "retained": 2,
+            "revoked": 0,
+            "unknown": 22,
+            "justified": 2,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 4
+          },
+          "path_audit": {
+            "retained": 2,
+            "revoked": 4,
+            "unknown": 18,
+            "justified": 6,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 2,
+            "revoked": 4,
+            "unknown": 18,
+            "justified": 6,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 2,
+            "revoked": 4,
+            "unknown": 18,
+            "justified": 6,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "3": {
+        "views": 8,
+        "pairs": 64,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 8,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 8,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 8,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 8,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 8,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 8,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 8,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "4": {
+        "views": 1,
+        "pairs": 16,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 1,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 1,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      }
+    }
+  },
+  "3": {
+    "all": {
+      "views": 729,
+      "pairs": 4096,
+      "counts": {
+        "visible": {
+          "retained": 217,
+          "revoked": 512,
+          "unknown": 0,
+          "justified": 342,
+          "unsupported_revocation": 387,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 37,
+          "revoked": 27,
+          "unknown": 665,
+          "justified": 64,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 278
+        },
+        "visible_or_wait": {
+          "retained": 217,
+          "revoked": 27,
+          "unknown": 485,
+          "justified": 244,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 98
+        },
+        "path_audit": {
+          "retained": 217,
+          "revoked": 125,
+          "unknown": 387,
+          "justified": 342,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 217,
+          "revoked": 125,
+          "unknown": 387,
+          "justified": 342,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 217,
+          "revoked": 125,
+          "unknown": 387,
+          "justified": 342,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "incomplete": {
+      "views": 665,
+      "pairs": 4032,
+      "counts": {
+        "visible": {
+          "retained": 180,
+          "revoked": 485,
+          "unknown": 0,
+          "justified": 278,
+          "unsupported_revocation": 387,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 0,
+          "revoked": 0,
+          "unknown": 665,
+          "justified": 0,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 278
+        },
+        "visible_or_wait": {
+          "retained": 180,
+          "revoked": 0,
+          "unknown": 485,
+          "justified": 180,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 98
+        },
+        "path_audit": {
+          "retained": 180,
+          "revoked": 98,
+          "unknown": 387,
+          "justified": 278,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 180,
+          "revoked": 98,
+          "unknown": 387,
+          "justified": 278,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 180,
+          "revoked": 98,
+          "unknown": 387,
+          "justified": 278,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_source": {
+      "views": 81,
+      "pairs": 256,
+      "counts": {
+        "visible": {
+          "retained": 37,
+          "revoked": 44,
+          "unknown": 0,
+          "justified": 66,
+          "unsupported_revocation": 15,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 37,
+          "revoked": 27,
+          "unknown": 17,
+          "justified": 64,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "visible_or_wait": {
+          "retained": 37,
+          "revoked": 27,
+          "unknown": 17,
+          "justified": 64,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "path_audit": {
+          "retained": 37,
+          "revoked": 29,
+          "unknown": 15,
+          "justified": 66,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 37,
+          "revoked": 29,
+          "unknown": 15,
+          "justified": 66,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 37,
+          "revoked": 29,
+          "unknown": 15,
+          "justified": 66,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_unknown_count": {
+      "0": {
+        "views": 64,
+        "pairs": 64,
+        "counts": {
+          "visible": {
+            "retained": 37,
+            "revoked": 27,
+            "unknown": 0,
+            "justified": 64,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 37,
+            "revoked": 27,
+            "unknown": 0,
+            "justified": 64,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 37,
+            "revoked": 27,
+            "unknown": 0,
+            "justified": 64,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 37,
+            "revoked": 27,
+            "unknown": 0,
+            "justified": 64,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 37,
+            "revoked": 27,
+            "unknown": 0,
+            "justified": 64,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 37,
+            "revoked": 27,
+            "unknown": 0,
+            "justified": 64,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "1": {
+        "views": 192,
+        "pairs": 384,
+        "counts": {
+          "visible": {
+            "retained": 84,
+            "revoked": 108,
+            "unknown": 0,
+            "justified": 138,
+            "unsupported_revocation": 54,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 192,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 138
+          },
+          "visible_or_wait": {
+            "retained": 84,
+            "revoked": 0,
+            "unknown": 108,
+            "justified": 84,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 54
+          },
+          "path_audit": {
+            "retained": 84,
+            "revoked": 54,
+            "unknown": 54,
+            "justified": 138,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 84,
+            "revoked": 54,
+            "unknown": 54,
+            "justified": 138,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 84,
+            "revoked": 54,
+            "unknown": 54,
+            "justified": 138,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "2": {
+        "views": 240,
+        "pairs": 960,
+        "counts": {
+          "visible": {
+            "retained": 69,
+            "revoked": 171,
+            "unknown": 0,
+            "justified": 105,
+            "unsupported_revocation": 135,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 240,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 105
+          },
+          "visible_or_wait": {
+            "retained": 69,
+            "revoked": 0,
+            "unknown": 171,
+            "justified": 69,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 36
+          },
+          "path_audit": {
+            "retained": 69,
+            "revoked": 36,
+            "unknown": 135,
+            "justified": 105,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 69,
+            "revoked": 36,
+            "unknown": 135,
+            "justified": 105,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 69,
+            "revoked": 36,
+            "unknown": 135,
+            "justified": 105,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "3": {
+        "views": 160,
+        "pairs": 1280,
+        "counts": {
+          "visible": {
+            "retained": 24,
+            "revoked": 136,
+            "unknown": 0,
+            "justified": 32,
+            "unsupported_revocation": 128,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 160,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 32
+          },
+          "visible_or_wait": {
+            "retained": 24,
+            "revoked": 0,
+            "unknown": 136,
+            "justified": 24,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 8
+          },
+          "path_audit": {
+            "retained": 24,
+            "revoked": 8,
+            "unknown": 128,
+            "justified": 32,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 24,
+            "revoked": 8,
+            "unknown": 128,
+            "justified": 32,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 24,
+            "revoked": 8,
+            "unknown": 128,
+            "justified": 32,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "4": {
+        "views": 60,
+        "pairs": 960,
+        "counts": {
+          "visible": {
+            "retained": 3,
+            "revoked": 57,
+            "unknown": 0,
+            "justified": 3,
+            "unsupported_revocation": 57,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 60,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 3
+          },
+          "visible_or_wait": {
+            "retained": 3,
+            "revoked": 0,
+            "unknown": 57,
+            "justified": 3,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 3,
+            "revoked": 0,
+            "unknown": 57,
+            "justified": 3,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 3,
+            "revoked": 0,
+            "unknown": 57,
+            "justified": 3,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 3,
+            "revoked": 0,
+            "unknown": 57,
+            "justified": 3,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "5": {
+        "views": 12,
+        "pairs": 384,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 12,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 12,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 12,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 12,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 12,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 12,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 12,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "6": {
+        "views": 1,
+        "pairs": 64,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 1,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 1,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      }
+    }
+  },
+  "4": {
+    "all": {
+      "views": 6561,
+      "pairs": 65536,
+      "counts": {
+        "visible": {
+          "retained": 2465,
+          "revoked": 4096,
+          "unknown": 0,
+          "justified": 3090,
+          "unsupported_revocation": 3471,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 175,
+          "revoked": 81,
+          "unknown": 6305,
+          "justified": 256,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2834
+        },
+        "visible_or_wait": {
+          "retained": 2465,
+          "revoked": 81,
+          "unknown": 4015,
+          "justified": 2546,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 544
+        },
+        "path_audit": {
+          "retained": 2465,
+          "revoked": 625,
+          "unknown": 3471,
+          "justified": 3090,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 2465,
+          "revoked": 625,
+          "unknown": 3471,
+          "justified": 3090,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 2465,
+          "revoked": 625,
+          "unknown": 3471,
+          "justified": 3090,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "incomplete": {
+      "views": 6305,
+      "pairs": 65280,
+      "counts": {
+        "visible": {
+          "retained": 2290,
+          "revoked": 4015,
+          "unknown": 0,
+          "justified": 2834,
+          "unsupported_revocation": 3471,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 0,
+          "revoked": 0,
+          "unknown": 6305,
+          "justified": 0,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2834
+        },
+        "visible_or_wait": {
+          "retained": 2290,
+          "revoked": 0,
+          "unknown": 4015,
+          "justified": 2290,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 544
+        },
+        "path_audit": {
+          "retained": 2290,
+          "revoked": 544,
+          "unknown": 3471,
+          "justified": 2834,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 2290,
+          "revoked": 544,
+          "unknown": 3471,
+          "justified": 2834,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 2290,
+          "revoked": 544,
+          "unknown": 3471,
+          "justified": 2834,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_source": {
+      "views": 289,
+      "pairs": 1024,
+      "counts": {
+        "visible": {
+          "retained": 175,
+          "revoked": 114,
+          "unknown": 0,
+          "justified": 258,
+          "unsupported_revocation": 31,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "all_known": {
+          "retained": 175,
+          "revoked": 81,
+          "unknown": 33,
+          "justified": 256,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "visible_or_wait": {
+          "retained": 175,
+          "revoked": 81,
+          "unknown": 33,
+          "justified": 256,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 2
+        },
+        "path_audit": {
+          "retained": 175,
+          "revoked": 83,
+          "unknown": 31,
+          "justified": 258,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "bounds": {
+          "retained": 175,
+          "revoked": 83,
+          "unknown": 31,
+          "justified": 258,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        },
+        "oracle": {
+          "retained": 175,
+          "revoked": 83,
+          "unknown": 31,
+          "justified": 258,
+          "unsupported_revocation": 0,
+          "unsupported_retention": 0,
+          "avoidable_unknown": 0
+        }
+      }
+    },
+    "by_unknown_count": {
+      "0": {
+        "views": 256,
+        "pairs": 256,
+        "counts": {
+          "visible": {
+            "retained": 175,
+            "revoked": 81,
+            "unknown": 0,
+            "justified": 256,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 175,
+            "revoked": 81,
+            "unknown": 0,
+            "justified": 256,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 175,
+            "revoked": 81,
+            "unknown": 0,
+            "justified": 256,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 175,
+            "revoked": 81,
+            "unknown": 0,
+            "justified": 256,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 175,
+            "revoked": 81,
+            "unknown": 0,
+            "justified": 256,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 175,
+            "revoked": 81,
+            "unknown": 0,
+            "justified": 256,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "1": {
+        "views": 1024,
+        "pairs": 2048,
+        "counts": {
+          "visible": {
+            "retained": 592,
+            "revoked": 432,
+            "unknown": 0,
+            "justified": 808,
+            "unsupported_revocation": 216,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1024,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 808
+          },
+          "visible_or_wait": {
+            "retained": 592,
+            "revoked": 0,
+            "unknown": 432,
+            "justified": 592,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 216
+          },
+          "path_audit": {
+            "retained": 592,
+            "revoked": 216,
+            "unknown": 216,
+            "justified": 808,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 592,
+            "revoked": 216,
+            "unknown": 216,
+            "justified": 808,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 592,
+            "revoked": 216,
+            "unknown": 216,
+            "justified": 808,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "2": {
+        "views": 1792,
+        "pairs": 7168,
+        "counts": {
+          "visible": {
+            "retained": 820,
+            "revoked": 972,
+            "unknown": 0,
+            "justified": 1036,
+            "unsupported_revocation": 756,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1792,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 1036
+          },
+          "visible_or_wait": {
+            "retained": 820,
+            "revoked": 0,
+            "unknown": 972,
+            "justified": 820,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 216
+          },
+          "path_audit": {
+            "retained": 820,
+            "revoked": 216,
+            "unknown": 756,
+            "justified": 1036,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 820,
+            "revoked": 216,
+            "unknown": 756,
+            "justified": 1036,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 820,
+            "revoked": 216,
+            "unknown": 756,
+            "justified": 1036,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "3": {
+        "views": 1792,
+        "pairs": 14336,
+        "counts": {
+          "visible": {
+            "retained": 592,
+            "revoked": 1200,
+            "unknown": 0,
+            "justified": 688,
+            "unsupported_revocation": 1104,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1792,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 688
+          },
+          "visible_or_wait": {
+            "retained": 592,
+            "revoked": 0,
+            "unknown": 1200,
+            "justified": 592,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 96
+          },
+          "path_audit": {
+            "retained": 592,
+            "revoked": 96,
+            "unknown": 1104,
+            "justified": 688,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 592,
+            "revoked": 96,
+            "unknown": 1104,
+            "justified": 688,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 592,
+            "revoked": 96,
+            "unknown": 1104,
+            "justified": 688,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "4": {
+        "views": 1120,
+        "pairs": 17920,
+        "counts": {
+          "visible": {
+            "retained": 234,
+            "revoked": 886,
+            "unknown": 0,
+            "justified": 250,
+            "unsupported_revocation": 870,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1120,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 250
+          },
+          "visible_or_wait": {
+            "retained": 234,
+            "revoked": 0,
+            "unknown": 886,
+            "justified": 234,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 16
+          },
+          "path_audit": {
+            "retained": 234,
+            "revoked": 16,
+            "unknown": 870,
+            "justified": 250,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 234,
+            "revoked": 16,
+            "unknown": 870,
+            "justified": 250,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 234,
+            "revoked": 16,
+            "unknown": 870,
+            "justified": 250,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "5": {
+        "views": 448,
+        "pairs": 14336,
+        "counts": {
+          "visible": {
+            "retained": 48,
+            "revoked": 400,
+            "unknown": 0,
+            "justified": 48,
+            "unsupported_revocation": 400,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 448,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 48
+          },
+          "visible_or_wait": {
+            "retained": 48,
+            "revoked": 0,
+            "unknown": 400,
+            "justified": 48,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 48,
+            "revoked": 0,
+            "unknown": 400,
+            "justified": 48,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 48,
+            "revoked": 0,
+            "unknown": 400,
+            "justified": 48,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 48,
+            "revoked": 0,
+            "unknown": 400,
+            "justified": 48,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "6": {
+        "views": 112,
+        "pairs": 7168,
+        "counts": {
+          "visible": {
+            "retained": 4,
+            "revoked": 108,
+            "unknown": 0,
+            "justified": 4,
+            "unsupported_revocation": 108,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 112,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 4
+          },
+          "visible_or_wait": {
+            "retained": 4,
+            "revoked": 0,
+            "unknown": 108,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 4,
+            "revoked": 0,
+            "unknown": 108,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 4,
+            "revoked": 0,
+            "unknown": 108,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 4,
+            "revoked": 0,
+            "unknown": 108,
+            "justified": 4,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "7": {
+        "views": 16,
+        "pairs": 2048,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 16,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 16,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 16,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 16,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 16,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 16,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 16,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      },
+      "8": {
+        "views": 1,
+        "pairs": 256,
+        "counts": {
+          "visible": {
+            "retained": 0,
+            "revoked": 1,
+            "unknown": 0,
+            "justified": 0,
+            "unsupported_revocation": 1,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "all_known": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "visible_or_wait": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "path_audit": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "bounds": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          },
+          "oracle": {
+            "retained": 0,
+            "revoked": 0,
+            "unknown": 1,
+            "justified": 0,
+            "unsupported_revocation": 0,
+            "unsupported_retention": 0,
+            "avoidable_unknown": 0
+          }
+        }
+      }
+    }
+  },
+  "unit": "Unique ternary observations in a finite policy model. No population weights."
+}

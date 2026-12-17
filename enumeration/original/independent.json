@@ -1,0 +1,81 @@
+{
+  "1": {
+    "full": 4,
+    "views": 9,
+    "pairs": 16,
+    "counts": {
+      "RETAINED": 1,
+      "REVOKED": 5,
+      "UNKNOWN": 3,
+      "minimal_certificates": 6,
+      "partial_RETAINED": 0,
+      "partial_REVOKED": 2,
+      "partial_UNKNOWN": 3,
+      "relevant_unknown_facts": 4,
+      "unknown_facts_in_ambiguous_views": 4,
+      "whole_RETAINED": 0,
+      "whole_REVOKED": 2,
+      "whole_UNKNOWN": 3
+    }
+  },
+  "2": {
+    "full": 16,
+    "views": 81,
+    "pairs": 256,
+    "counts": {
+      "RETAINED": 17,
+      "REVOKED": 25,
+      "UNKNOWN": 39,
+      "ambiguous_with_irrelevant_facts": 12,
+      "minimal_certificates": 42,
+      "partial_RETAINED": 10,
+      "partial_REVOKED": 16,
+      "partial_UNKNOWN": 39,
+      "relevant_unknown_facts": 64,
+      "unknown_facts_in_ambiguous_views": 76,
+      "whole_RETAINED": 0,
+      "whole_REVOKED": 2,
+      "whole_UNKNOWN": 7
+    }
+  },
+  "3": {
+    "full": 64,
+    "views": 729,
+    "pairs": 4096,
+    "counts": {
+      "RETAINED": 217,
+      "REVOKED": 125,
+      "UNKNOWN": 387,
+      "ambiguous_with_irrelevant_facts": 198,
+      "minimal_certificates": 342,
+      "partial_RETAINED": 180,
+      "partial_REVOKED": 98,
+      "partial_UNKNOWN": 387,
+      "relevant_unknown_facts": 768,
+      "unknown_facts_in_ambiguous_views": 1002,
+      "whole_RETAINED": 0,
+      "whole_REVOKED": 2,
+      "whole_UNKNOWN": 15
+    }
+  },
+  "4": {
+    "full": 256,
+    "views": 6561,
+    "pairs": 65536,
+    "counts": {
+      "RETAINED": 2465,
+      "REVOKED": 625,
+      "UNKNOWN": 3471,
+      "ambiguous_with_irrelevant_facts": 2256,
+      "minimal_certificates": 3090,
+      "partial_RETAINED": 2290,
+      "partial_REVOKED": 544,
+      "partial_UNKNOWN": 3471,
+      "relevant_unknown_facts": 8192,
+      "unknown_facts_in_ambiguous_views": 11288,
+      "whole_RETAINED": 0,
+      "whole_REVOKED": 2,
+      "whole_UNKNOWN": 31
+    }
+  }
+}

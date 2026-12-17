@@ -1,0 +1,85 @@
+[
+  {
+    "DOI": "10.1109/24.406574",
+    "title": [
+      "Joint reliability-importance of components"
+    ],
+    "author": [
+      {
+        "given": "M.J.",
+        "family": "Armstrong",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Reliability"
+    ],
+    "volume": "44",
+    "issue": "3",
+    "page": "408-412",
+    "published": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "update-to": null,
+    "updated-by": null,
+    "relation": {}
+  },
+  {
+    "DOI": "10.1109/24.210266",
+    "title": [
+      "Joint reliability-importance of two edges in an undirected network"
+    ],
+    "author": [
+      {
+        "family": "Jung Sik Hong",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "family": "Chang Hoon Lie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Transactions on Reliability"
+    ],
+    "volume": "42",
+    "issue": "1",
+    "page": "17-23, 33",
+    "published": {
+      "date-parts": [
+        [
+          1993,
+          3
+        ]
+      ]
+    },
+    "update-to": null,
+    "updated-by": null,
+    "relation": {}
+  }
+]

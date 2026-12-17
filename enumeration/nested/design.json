@@ -1,0 +1,8 @@
+{
+  "flat": "SA AT SB BT SC CT SD DT",
+  "series": "SA SB AC BC CD CE DT ET",
+  "gates": "SA AB AC AD BE CE DE ET",
+  "mesh": "SA SB AC AD BC BD CT DT",
+  "bypass": "SA SB AB AC BC AT BT CT",
+  "cycle": "SA SB AB BA AC BC BT CT"
+}

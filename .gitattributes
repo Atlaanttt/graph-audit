@@ -1,0 +1,4 @@
+# Keep the original bytes for replication checks.
+* -text
+*.docx binary
+*.pdf binary

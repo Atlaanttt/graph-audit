@@ -2,9 +2,17 @@
 
 A temporary grant has been removed. The audit reports whether an employee can still read a document, whether all routes are blocked or whether evidence is missing. This repository contains the simulation code, synthetic test inputs, recorded authorization decisions and reproducible tables.
 
-## Start with the paper
+## IEEE DG 2027
 
-[All six tables as data](tables.json) В· [Per-graph counts](validation/by_graph.csv) В· [Mask definitions](enumeration/nested/design.json) В· [One decision per row](results/pairs.csv)
+This repository accompanies our paper prepared for the [2027 IEEE 4th International Student Conference on Digital Generation](https://sc.astanait.edu.kz/) (IEEE DG 2027), scheduled for February 24-26, 2027, in Astana, Kazakhstan.
+
+The paper cites [commit `461ba1a`](https://github.com/Atlaanttt/graph-audit/tree/461ba1a2a5470d543a68a9b8da9dc4cc0d453522). That revision contains the code, synthetic data and recorded authorization decisions used to produce Tables I through VI.
+
+We thank [CORE](https://github.com/core-aitu) for supporting our participation in IEEE DG 2027.
+
+## Reproduce the results
+
+[All six tables as data](tables.json) · [Per-graph counts](validation/by_graph.csv) · [Mask definitions](enumeration/nested/design.json) · [One decision per row](results/pairs.csv)
 
 Run these commands from the repository root. The first command needs only the Python standard library. For the full replay, use a clean environment with Python 3.13.15 on Windows, NumPy 2.5.3 and NetworkX 3.7. Keep assertions enabled. The simulation starts four workers.
 
